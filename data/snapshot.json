@@ -17,7 +17,7 @@
     "url": "https://github.com/anujkumarsharma1/anujkumarsharma1",
     "stars": 0,
     "forks": 0,
-    "pushed_at": "2026-11-27T12:10:07Z",
+    "pushed_at": "2026-11-28T11:39:58Z",
     "archived": false,
     "language": "Python",
     "languages": {
@@ -435,43 +435,6 @@
   "contributions_all_time": 321,
   "contributions_last_year": 253,
   "calendar": [
-   [
-    {
-     "date": "2025-11-23",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-24",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-25",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-26",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-27",
-     "count": 0,
-     "level": 0
-    },
-    {
-     "date": "2025-11-28",
-     "count": 1,
-     "level": 1
-    },
-    {
-     "date": "2025-11-29",
-     "count": 3,
-     "level": 1
-    }
-   ],
    [
     {
      "date": "2025-11-30",
@@ -2395,6 +2358,13 @@
      "count": 0,
      "level": 0
     }
+   ],
+   [
+    {
+     "date": "2026-11-29",
+     "count": 0,
+     "level": 0
+    }
    ]
   ],
   "daily": {
@@ -3460,7 +3430,8 @@
    "2026-11-25": 2,
    "2026-11-26": 2,
    "2026-11-27": 0,
-   "2026-11-28": 0
+   "2026-11-28": 0,
+   "2026-11-29": 0
   },
   "events": [
    {
@@ -3495,7 +3466,7 @@
    }
   ]
  },
- "synced_at": "2026-11-28T11:39:52Z",
+ "synced_at": "2026-11-29T11:51:08Z",
  "codeforces": {
   "handle": "anujquant",
   "rating": null,
