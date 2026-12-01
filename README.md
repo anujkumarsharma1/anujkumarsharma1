@@ -15,7 +15,7 @@
   <a href="https://medium.com/@cybersmith"><img src="assets/generated/comms-medium.svg" height="46" alt="Medium"></a>
 </p>
 
-<p align="center"><img src="assets/generated/player-card.svg" width="100%" alt="Player card: 272 commits all-time, 255 contributions in the last 12 months, streak 1 days (best 4), rank Sergeant"></p>
+<p align="center"><img src="assets/generated/player-card.svg" width="100%" alt="Player card: 272 commits all-time, 255 contributions in the last 12 months, streak 0 days (best 4), rank Sergeant"></p>
 
 <p align="center"><img src="assets/generated/loadout.svg" width="100%" alt="Armory, top languages: TypeScript 32%, JavaScript 30%, Dart 18%, Python 13%, Liquid 2%"></p>
 
@@ -38,14 +38,14 @@
 | Commits (public, all-time) | 272 |
 | Contributions (last 12 months) | 255 |
 | Active days (last 12 months) | 46 |
-| Current streak | 1 day |
+| Current streak | 0 days |
 | Best streak (all-time) | 4 days |
 | Pull requests opened | 16 |
 | Public repos (forks excluded) | 29 |
 | Stars on own repos | 7 |
 | Rank | Sergeant (327 XP = all-time contributions) |
 | Top languages (share of bytes, excluding HTML/CSS/SCSS) | TypeScript 31.5%, JavaScript 30.0%, Dart 17.9%, Python 13.1%, Liquid 2.2% |
-| Last sync | 2026-11-30 18:59 IST |
+| Last sync | 2026-12-02 02:26 IST |
 
 </details>
 
